@@ -1,0 +1,21 @@
+ZIPA Small CR-CTC 500k
+Jian Zhu, Farhan Samir, Eleanor Chodroff, David R. Mortensen (2025)
+ZIPA: A family of efficient models for multilingual phone recognition.
+https://aclanthology.org/2025.acl-long.961/
+https://github.com/lingjzhu/zipa
+Model and tokens under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+https://huggingface.co/anyspeech/zipa-small-crctc-500k/tree/dfe87c97662606fa6db90ad06f627d4363314744
+model.int8.onnx (packaged as zipa.onnx) and tokens.txt are unmodified.
+Scoring, prompts and pronunciation guidance are specific to Tilcha.
+ONNX Runtime for Android 1.23.2, Microsoft, MIT license. See ort-LICENSE.txt and ort-ThirdParty.txt.
+
+
+Whisper Base multilingual, OpenAI, MIT. See Whisper-LICENSE.txt.
+Encoder and decoder in int8 ONNX format, conversion by k2-fsa/sherpa-onnx.
+https://huggingface.co/csukuangfj/sherpa-onnx-whisper-base/tree/bb53ee204431c90d314c1cc08d28d23e5b7927cc
+base-encoder.int8.onnx, base-decoder.int8.onnx, base-tokens.txt unchanged.
+Local generation uses Google ML Kit GenAI Prompt 1.0.0 on devices with AICore.
+
+Local lookup data en.lex and ar.lex derived from IPA-Dict, copyright 2016 dohliam, MIT license.
+https://github.com/open-dict-data/ipa-dict (en_US and ar, stripped stress, shortened and indexed).
+English source cmudict-ipa by Lingliang Zhang. See ipa-LICENSE.txt and cmuipa-LICENSE.txt.
